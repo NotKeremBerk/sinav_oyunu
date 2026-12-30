@@ -1,6 +1,8 @@
 # Yapmam gereken:
 Şuana kadar öğrendiğimiz herşeyle GDevelop oyunu yapıp
-Github'da paylaşmak
+GDevelop'ta yayınla
+Vercel'den HTML olarak yayınla
+Github'da paylaş
 
 # Plan:
 Tavşan = Oyuncu || Kurt = Düşman
