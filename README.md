@@ -3,8 +3,7 @@
 Github'da paylaşmak
 
 # Plan:
-Tavşan = Oyuncu
-Kurt = Düşman
+Tavşan = Oyuncu || Kurt = Düşman
 
 Tavşan havuç toplamayı çalışırken Kurt ona saldırıcak.
 
