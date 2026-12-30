@@ -1,7 +1,10 @@
 # Yapmam gereken:
 Şuana kadar öğrendiğimiz herşeyle GDevelop oyunu yapıp
+
 GDevelop'ta yayınla
+
 Vercel'den HTML olarak yayınla
+
 Github'da paylaş
 
 # Plan:
